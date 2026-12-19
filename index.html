@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Asociación de Vecinos Barrio de La Toledana · Ávila</title>
+  <meta name="description" content="Talleres, visitas guiadas y vida de barrio en La Toledana (Ávila). Hazte socio por 5 € al año por familia." />
+  <meta name="theme-color" content="#182a44" />
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+  <link rel="preload" href="fuentes/gabarito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/logo.css" />
+  <link rel="stylesheet" href="css/sitio.css" />
+  <script>document.documentElement.classList.add("js"); try { if (localStorage.getItem("letra") === "grande") document.documentElement.classList.add("letra-grande"); } catch (e) {}</script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Iconos (se usan con <use href="#i-…">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lugar" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-correo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-letra" viewBox="0 0 24 24"><path d="M3 18l5-12 5 12M5 14h6M15 18l3-7 3 7M16 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- Piezas del logo de la asociación (css/logo.css) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><path id="lt-cielo" d="M50 91H850L694 336H193z"/><path id="lt-sol" d="M386 309C384 284 408 266 438 266S492 284 490 309z"/><path id="lt-muro" d="M190 328C330 290 545 290 690 333L600 470 425 440 276 470z"/><path id="lt-pena" d="M276 478C281 396 345 354 440 354S592 398 598 466L425 714z"/><path id="lt-dibujo" fill-rule="evenodd" d="M431.1 85l89.9-.7 127 1.3 189 6 20 .9 1.1 .5 .1 1-5.8 11-9.9 16-39.7 56-14.8 26-81.2 116-12.9 21-11.7 22-18.3 24-42.5 63-13.9 19-10.2 12-86.1 125-29.5 40-16.5 28-16.7 25-8.5 11.6-8 9.4-5.4 5-3.6 1.7-2-2-32.9-55.7-34.5-53-120.4-200-111.6-183-3.6-7.5-2.9-1.5-1.1-1.7-38.9-67.3-15.7-25-17.4-25.7-.5-10.3 .5-1.3 1-.4 120-1.2 209-4.5zM59 98.8l-1.1 1.2 1.1 4 1 1.7 4 1.6 1 1.2 2.8 10.5 4 10 11.9 23 39.2 63 4.3 3 12.3 23 20.2 34 2.1 3 2.4 1 .9 7 .9 1.2 3.3 .8 7.4 15 11.9 20 1.4 1 21-4.3 48-7.4 13-3.2 14-4.4 42-.5 14-1.9 6-1.8 1.2-1.5-.2-1.5-5-1.2-2.7-4.3-2.3-.8-96-9.5-31-2.3-5-1-.6-1.4 1.6-1.4 16-1 15 1.1 41 5.5 12 .9 17-.6 3.6-.5 1.2-2-.5-5-2.7-5 .6-1 1.8-.4 10 1.1 22 5.6 9.2 .7 .1-1-1.3-1.1-9-4.9-64.7-32-10.1-6-.7-1 .5-.4 4 .9 10 4.1 82 38.8 2 .8 1-.4 .9-1.8-.2-2-3.7-4.3-16.5-10.7-2.5-3.8-7.6-4.2-4.2-4-.5-2 1.3-.2 33 22.5 3 1.1 .2-1.4-6.3-9-41.4-49-.6-1 1.1-1 1.9 1 1.4 3 2.7 1 .9 1 27.7 34 3.9 2 9.9 14 6.6 5.1 3 1.3 2-.1 .5-1.3-.9-3-7.1-12 2.5-.3 1.5-1.7-3.5-10 2 1.6 12.4 14.4 1.6 .9 1-.2 .1-2.7-8-18-26.3-53-.3-1 .5-1 2.3 2 14.4 29 12 22 11.2 17 3.1 2.5 1-.3 .3-1.2-1.2-8-4.5-13 .4-1.4 1-.1 1.2 1.5 2.4 8 3.9 8 4.5 4.2 2 0 .5-1.2-2.2-8-9.4-27-1.2-5 .1-1 1.2-.5 2 .2 1.6 1.3 6 22 7.3 18 1.1 1.9 1-.3-.8-6.6-5.6-25 .3-1 1.1-.3 1.3 1.3 5.7 23.5 7 2.6 1.4-1.1 .9-12 2.3-74 1.4-1.8 3-.4 1 1.2-3.3 70-.3 15 .6 1.7 5.6-3.7 3.7-5 2.7-12.1 1-.3 1 1.4 0 11 .6 3 1.4 .5 1.4-1.5 13.9-41 8.4-31 1.3-2.2 6-.3 .7 1.5-3.7 2.4-1.3 2.6-14.1 44-8 29-.2 2 1.6 2.1 1 0 2-2.1 35-48.2 1-.5 .3 .7-2.3 4.9-21.7 34.1 .6 2 1.1 .4 2-1.7 2 0 .4 3.3 .6 .6 1-.3 6-5.3 7.2-8 22.8-29.7 8-9.3 8-7.4 4-2.8 1.9 .2-4.9 7.6-12 15-42.5 48.4 .2 5 1.3 2.6 2-.4 3.9-2.2 20.1-13.6 .8 .6-.8 1.5-7.2 7.5-1.1 4 1.3 .7 1-.4 14-9.2 34-27.4 15-10.8 15-8.2 6-2.1 6-1.1 1 .5 .3 1-.8 1-12.5 5.7-10 6-24 17.2-46 37-.5 2.1 .9 2 1.6 .6 5-1.4 32-12.5 8.8-2.7 .3 1-1.1 1.2-17 7.7-15 8.6-1 1.5 .2 2 .8 .6 2-.2 34-11.2 61-23.6 24-7.8-.9 1.2-4.1 2.2-21 9.2-95 37.1-1.5 1.5-.6 3 2.1 1 12 0 3 2.4 3-.1 115-13.7 24-2.1 0 2.7-2 1.4-114 15.1-18 3.1-3 1.1-.3 1.1 2.3 4.8 2 2.4 3 2.3 4 1.7 6 .8 22-.3 24 6.5 50 10.5 33 8.6 4-.4 2.3-1.9 40.4-61 109.5-161 1.3-3-.6-3-.9-.8-3-.2-284 0-145-1-93 .7zM356 223l1-.8 1 .8 2.5 4-.5 .9zM360.1 228l.9-.5 3.5 1.5 6.3 10-.8 1zM439 274l-15 1.9-13 4.8-9 5.1-8 6.1-1.5 2.1 .5 2 4 5.7 2 .5 21-1.6 36-.2 20-2 5-1.3 1.4-2.1-4.4-7.2-4-2.9-7.8-2.9-2.2-3.3-10-3zM454 304l-9.5 1-.5 1 .8 9 .7 2 2.5 .3 17-2.1 2-1 .4-8.2-.7-2zM375 305.8l-10 3.8-3 2.4-2.2 3-1.1 3-.2 6 1.4 6 1.1 1.2 4-.9 5.9-3.3 3.2-3 2.9-4 2.3-5 1.2-8-.5-1.5-1-.3zM508 306.9l-5 .8-7 2.7-.6 1.6 .4 6 .4 3 .8 .9 12-1.6 3.2-1.3 .8-2 .3-9-1.3-1.4zM429 310.9l-15.9 2.1 .7 8 1.2 2.8 17-2.3 .7-9.5-.7-1.1zM337 313.9l-10 3-6 4.5-3.6 6.6-.8 4 .4 5.4 2 .8 7 .7 3-.9 .8-2-2.3-4 .5-1.8 8-3.1 9-5.6 .6-6.5-.6-1.6zM288 315.9l-10 1.9-4 2.1-4.1 4.1-6.1 12 .2 1 2.8 2 3.2 3.6 2 .2 6-1.4 2-2.7 1.6 .3 1.4 2.7 2 .8 12-1.5 2-1.6 2.2-5.4 1.2-7 0-7-1.3-4-2.1-.9zM544 318l-8 2-4 2.1-1.5 1.9 2.1 5 9.1 14 2.3 .9 17-3.7 .5-1.2-.5-13-.9-2-10.8-3zM593 317.7l-1 2.3 1.6 7 3.4 4.7 6 4.7 7 4.2 3 .7 5.8-1.3 4.1-3-.6-5-1.6-4-2.1-3-3.6-3.3-8-3.1-7-.9zM210 322.9l-1.3 1.1-1.5 5-1.4 2-1.8 1.2-5 1.5-.8 1.3 1.7 5 3.1 4.2 2 1.3 7-1.4 7-2.6 3-2.1 2.4-3.4-.1-6-3.4-7-1.9-.8zM472 327.9l-4 .9-.3 1.2 4.3 5.5 6 2.9 9 2 3-.1 6-2 2.9-2.3 .6-4-1.5-1.5-14-2.8zM390 329l-4 1.5-3 2.5-2.2 5 .2 1.5 1 .7 9 .2 10 2.2 17-1.2 1.9-1.4 .4-8-1.3-1.9-17-1.6zM651 334l-1 4.7-5 4.1-2 3.5-.4 7.7 .4 .6 3 .5 1 4.3 7 1.1 5 4.3 1 0 6-3.9 5.2-5.9 4.1-7 2-7-1.3-1.2-4-.5-3-2.7-13-1.2-2-2.2zM508 335.9l-3.1 2.1-2.3 5 .4 1.6 1.9 1.4 3.1 5.2 13 7.1 8-1.1 1.9-1.2-.9-8-1.4-4-13.6-7.2-4-1.1zM589 340.9l-5.2 7.1-3.1 6 0 3 2.1 3 6.2 3.3 11 3.7 7-.7 6-3.3 .3-8-7.5-6-4.9-8-1.9-.6zM234 342l-5 .7-7 3.2-4.3 4.1-3 6-.7 4 .3 4 8.6 14 2.1 1.5 5-.9 2-1.4 .9-3.2-.3-6 8.4-2.4 4.3-8.6 .4-5-1.5-5-4.2-3.6zM279 352.9l-6 1.9-5 3.6-1 1.6-.1 9 1.9 8 1.2 2 5 1.9 2-.7 4.2-4.2 10.4-16-.6-1.3-8-1.1-1-.6-2-3.9zM326 354l-4 .5-1 1.5 .4 10-.9 10 .5 1.2 1 .2 10-3.1 7-3.6 3.4-3.7 1.8-6-.1-4-1.2-3zM434 355l-17 1.5-3 3.2-8 2.4-2-1.6-3 .3-7.7 5.2-.5 2 1.1 6-2.1 3 1.2 2.2 29.6 1.8 .3 1-.9 1.4-9 5.3-2-.1-2-1.8-36-3-17-.1-12 2.1-8 2.8-15 8.4-18 14.8-14 19.2-9.5 16-2.9 8-.9 7 2.1 11 4.8 10 9.4 12.9 13 14.3 2 .6 15-4.5 1.7-1.3 1.1-2 1.2-.2 15 3.6 2 5.9 5.5 1.7-.1 2-3.1 8 .7 1.2 4 .8 .7 2 1.2 1 3.3 1 .1 1-1.6 3-2.7 2.6-3 1.7-8 1.8-1.3-.1-2.7-2.7-8 .2-6-1.8-.5 2.3 2.1 7 4 8 6.4 7.3 6 3.8 8.2 2.9 6.8 15.5 1 .6 1.4-1.1-.3-8 .9-1.4 1.2 .4 1.7 9 4.1 9.4 1.3-.4 1.5-9 5.2-3.6 1.4 .6 2.6 10 1.6-1 2.9-8 1.5-1.2 1.3 .2 .1 9-3.2 20-.8 2-2.4 1.3-1.5-.3 1.4-15-1.9-.3-5 1.2-2.2 2.1-.2 10 1.5 12 .9 1.1 6.5 .9 .1 2-1.8 2 .8 5 3.1 8 4.2 8 21.1 35 4 2.3 13.1 20.7 1.9 1.5 4-.5 2.3-2 157.7-229 6.5-14 1.9-6 .2-3-.4-6-2.2-4.9-7.8-11.1-7.2-8.5-2 .3-.9 1.2 3.9 5.8 .4 2.2-1.4 2.2-4.8 2.8 0 2 1.8 1.8 12 5.2-.1 3-.9 1.2-7 1.8 .9-5-.9-1-4-.7-6-2.3-14-9-.1-2 1.1-1 10-5.3 5-3.8 3.2-3.9 .5-2-6-2-.1-1 1.6-2-.4-1-4.8-4.1-4-1.3-10.1-.6 .3-2 6.8-2.4 .3-1.6-1.3-2.2-6-.8-15 .9-4-.6-3-1.8-.9-1.5 .9-1.1 15-1.4 1.3-.5 .2-1-2.9-4-6.6-4.2-2.4-4.8-1.6-1.1-14-6.2-12-4-26-5.1-2-2.6-1-.2-19-1.3zM620 357.5l-1.5 1.5-1.7 7-.5 9-1.9 9 .8 4 1.8 1.6 11 3.7 8-1 1.2-1.3 3.2-7 2-6 .6-6-.9-6-3.1-2.1-11-5.1-4-1.1zM308 368.9l-1 3.3-6.2 1.8-1.8 2-1.5 12 .4 4 1.1 1.2 4-.8 4-2.2 6-7.2 0-1.4-2-.5-.6-1.1 .8-11-1.2-.6zM566 368.4l-1.2 2.6-.8 9 1 1.6 23 14.4 .9 3 1.1 .7 8.9-1.7 .3-3-1.9-8-3.1-6-4.2-4.6-4-2.9-6-2.9-7-1.8zM380 369.9l-8.9 1.1-.4 3 1.3 1.2 4 .8 4-1.3 1-.7 .6-3zM439 388l2-.9 13-.1 17 1.7 2.3 1.3 .7 3.7 1 1 9.3 3.3 1.1 1 .1 1-1.5 1.6-8 .4-2 2.3-3-.1-23-8.1-6.3-4.1zM237 388.9l-3 .6-1.3 1.5 .9 9 1.4 1.2 7-1.2 1.9-1 .4-1-.2-9zM266 402.7l-1.2 1.3-.3 2 1.3 2 4.2 1.8 5 3.5 2.8-.3 2-2 .5-4-1.3-4.3zM614 402.8l-1.4 1.2-1 4 .8 8 1.6 1.4 6-.3 3.4-2.1 1.9-3 .2-3-1.2-6-1.3-.9zM506.1 405l5.9-.7 1.2 .7-2.2 3-4 2-2.9-1-.6-1 .5-2.3zM557.7 408l1.3 .2 3 2.4 0 1.7-22 1.1-1.3 .6 .1 4-9.8-1.1-1.2-.9-1.3-4 .3-1 1.2-.5zM259 414l-7.5 1-1.6 3-.2 3 1.9 5 3.1 5 5.3 6.6 3 .7 2-1.7 3.4-6.6 1-3 .5-6-.9-1.2-3.1-.8-2.9-4.8zM556.8 420l1.5 1-1.3 1.6-13 5.2-.9-.8 2.9-4.4zM433.1 442l3.9-.4 .7 1.4-.3 6-1.4 2.9-4 3.6-10 4-1.2-1.5-2-8 0-3 6.2-3.1zM320.8 457l6.2-.8 1.4 .8-.3 4-1.4 2-2.7 2.1-9 2.4-8 .5-3.4-1-1.2-5 1.6-1.7 6-1.7zM377.1 492l4 0 1.5 2-.6 2.4-14 4.8-6 1.1-17 1-1.5-.3-.5-1-.2-2 1.2-1.2 9-4 12-2.2zM442.9 498l1.1-.7 5 0 15 1.4 11 2.1 1.5 1.2 .2 1-1.9 3-4.8 2.3-11 2-10 .9-1 1.8 1 1.1 4 1.4 .4 3.5-3.4 6.8-5 1.6-6-1.7-5-.5-.5-1.2 .5-4-.6-1-10.4-1.9-1.3-1.1-.1-1 2.8-3 5.6-2.4 9-2 19.2-2.6 .7-1-.9-1.4-14-.4-.9-1.2zM549 514l0 2-5 7.9-21.4 26.1-3.8 6-3.3 7-3.8 3-1.7 4.6-1 1-3-1.8-3 .8-4 2-4 3.1-16.9 17.3 .4 5-.5 1.2-8-1.1-1.7-3.1-1.3-.5-14 5.5-10 5.2-1.4 1.8 0 3 3.4 2.4 .6 1.6-4.6 7.4-6 .4-4-1.3-3-6.9-6-1.5-1-2.9-1-.7-18-1.8-7-.1-2 .9-.6 4.5 1.5 6-1.9 .7-1.3-.7-1.6-8 .5-3 2.4-4.5 14-.6 1-.9 1.7-5 3.3-1.2 6-.3 3 1.9 6.3-2.4 2.1-13 4.6-4.3 2.1-4.7 .9-10.2 14-5.3 7-.3 3 2.6 1 0 9-4.3 11-1.8 11-.5 4-2.8 4 .8 1.8 9.8 2.2 .2 2-1.2 1.3-6-2.1-3 .8-6 11-3.9 1.9 .9 1.1 2 2-.7 7.1-7.3 12.9-15.5zM311 516.9l-.4 1.1 1.2 4 3 6 4.2 .3 3-1.5 1.4-2.8-.4-3.2-4-1.6-3-2.9zM370 552l3 .1 .3 .9-1.3 1.3-13 1.4-2-.7-.3-1 3.3-1.3zM451 564.8l-3 1.3-1.3 2.9 .4 2 1.9 1.5 3-.9 2.4-4.6-.4-2.5zM480 570.9l-.9 1.1 .9 5.8 1 .1 5-2.5 1.3-1.4 .3-2-.6-1.5zM473 572.6l-1.6 1.4-.4 2-.3 4 .3 1.2 1 .5 2-.7 .9-3 .4-4-.6-1zM444 573.9l-4.6 6.1-1.8 6-5.5 5 1.2 4 2.7 2.2 8-2.1 8.3-5.1-1-7-1.9-5-3.4-4.2zM459 576.8l-2.1 3.2-1.1 4-.1 4 .3 1.1 1 .5 6-1.1 1.3-1.5 .6-2-1-8-.9-.6zM360 598.8l-.6 1.2 1.4 6 1.2 1.2 2 0 1.3-2.2-.8-4-1.5-1.5zM432.9 644l1.9 0-1.2 2-3.6 2.4-2 .4-.6-.8 .6-1.3zM410.7 665l5.3-.7 .5 1.7-.5 3.8-1 1.2-8 3.1-.5-1.1 1.1-6 .6-1zM427.7 666l1.3-.6 1 .7 2.1 5.9-.1 1.2-8-1.3 0-2.7 3-1.5zM444.9 666l1.3 0 .3 2-.8 6-.4 1-1.3 .6-1.3-.6-.6-5 .5-2z"/><path id="lt-arriba" fill-rule="evenodd" d="M360.8 4l7.2-.4 7 1 9 4 4 3.5 3.1 3.9 3 6 1.3 5 .7 6-.5 10-1.4 6-2.9 6-4.2 5-4.1 3.2-6.2 2.8-5.8 1.3-8 .1-6-1-9-4.3-4.5-4.1-2.8-4-2.9-7-1-5 0-13 1-5 3.2-7.3 3.6-4.7 5.4-4.4 6-2.7zM221.9 5l11.1-.4 2 1 23 57.4 .6 3-12.1 0-5-12-1.5-1.5-17-.1-7.2 .6-4.6 12-1.2 1.3-11.5-.3 .1-2zM282.9 5l46.1-.4 2 .5 0 9.1-2 .6-14 0-1.7 1.2-.2 49-1.1 1.3-10 0-1.1-1.3-.1-49-1.8-1.2-14 .1-2-.6zM459.5 5l44.6 0 .4 8-.5 1.4-1 .4-30 .1-1.5 1.1-.2 11 .7 1.5 29 .5 1 1 .2 6-.1 2-1.1 1-29 .4-.7 1.6 0 13 .7 2 1 .3 32 .3 .6 1.4 0 5-.6 3.2-45.5-.2-.6-1 0-16 0-43zM516.5 5l23.5-.4 9 1 4 1.3 3.7 2.1 5.6 6 3.9 9 1.2 8-.1 9-1 6-2.2 6-3.1 5-4.2 4-6.8 3.2-7 1.2-26.5-.4-.5-3 0-56zM596.9 5l11.1-.4 2.2 1.4 22.9 57 .5 3-11.6 .3-1.3-1.3-4.8-12-7.9-.6-17 .4-5.6 13.2-11.9 0 .1-2zM641.4 5l9.6-.4 2 .6 22.8 36.8 2.2 2.4 .6-4.4 0-34 1.4-1.4 9.3 .4 .5 1-.5 60-10.3 .4-2-1-21.8-35.4-2.2-2.4-.6 2.4-.1 35-1.3 1.4-9.5-.4-.6-4 0-55zM721.9 5l11.1-.4 2.2 1.4 22.9 57 .5 3-12.1 0-5.5-12.9-4-.7-20 .1-1.8 1.5-4.8 12-11.9 0 1.3-5zM151.6 6l1.4-.7 9 0 1 .3 .6 1.4 .4 48.6 2 .7 28 .3 .6 1.4 0 7-.6 1.2-42.3-.2-.4-2zM406.6 6l1.4-.7 9 0 1 .4 .6 1.3 .4 48.6 2 .7 28 .3 .6 1.4 0 7-.6 1.2-42.3-.2zM361 14.8l-4 1.9-2.8 2.3-3.6 6-1.7 10 .8 8 3 7 4.3 4.2 4 2 4 .8 6-.6 6.3-3.4 4.3-6 1.9-9-.9-11-2.5-6-5.1-4.7-3-1.4-4-.7zM530 14.9l-1 .4-.6 1.7 .1 38 1.5 1.3 10-.1 6-.8 5.2-3.4 2.1-4 1-4 .4-13-1.7-8-3-4.5-5-2.8-6-.8zM228 20.5l-1.1 1.5-6.7 19 1.8 1.1 13 0 1.3-1.1-.2-1-6.7-18zM603 20.5l-1.1 1.5-6.7 19 1.8 1.2 13-.1 1-.6 .1-1.5-6.7-18zM728 20.5l-1.1 1.5-6.7 19 1.8 1.2 13-.1 1.3-1.1-.2-1-6.7-18z"/><path id="lt-izq" fill-rule="evenodd" d="M67.6 207l2.4 .2 6.2 10.8-37.2 50.6-2 1.6-6.4-10.2 8.3-12-3.7-7-9.2-14-14 2.3-1.4-1.3-5.1-9 9.5-2.4zM59 219.9l-21 4.7-.1 1.4 7.1 11.5 1 .6 1.6-1.1 11.7-15 .6-1zM85.7 250l5.3 .2 4 1.4 3.8 2.4 4.7 5 4.5 7.4 2.1 5.6 .5 5-.6 4.7-3.3 6.3-3.7 3.3-1.3-.3-5.9-9 2.7-4 .9-3-.3-3-1.7-4-2.4-3.4-3.1-2.6-2.9-1.1-3 1-1.7 2.1-.5 3 5.4 21 .3 6-1.2 5-3.2 5-6.1 4.3-6 1.5-7-.6-4-1.8-4-3.1-7.1-9.3-3.1-7-.9-4-.2-4 1-5 1.8-4 3.1-4 2.4-2.3 2 .2 5.9 8.1-3.4 5-1.3 4 .2 4 1.5 4 3.8 5 3.3 2.2 4 .7 4-1.6 1.7-2.3 .5-3-5.2-20-.1-8 1.8-5 3.2-4 5.1-3.2zM109.5 302l6.5-.5 6 1 6 2.5 4.1 3 5.3 6 3.6 6.4 2.4 7.6 .3 6-.7 5-1.8 5-3.1 5-5.1 5.3-5 3.7-8 4.2-8 2.1-5 .2-6-1.1-5-2.2-4.7-3.2-3.9-4-3.4-5-3-6.4-1.4-5.6-.2-5 .5-4 2-6 5.7-8 9.4-7.1 6-3zM113 313.9l-8 2.9-7 4.8-5 5.7-2.1 5.7 0 5 2.9 7 5.2 5 6 2.2 4 0 4-.9 10-5.2 6.5-6.1 2.8-6-.1-7-2.1-5-3.1-4-3-2.2-4-1.7zM148.2 360l3.8-.3 9 2 5.8 3.3 4.2 4 4.2 6 2.9 7 .6 5-.4 6-3.8 8-1.5 1.8-1.7 .2-7.3-7.5 2.9-6.5 .3-5-1.8-5-3.4-4.2-3-2-3-1-4-.3-6 1.4-6 2.8-7 5-4 4.3-2.3 5-.2 6 2.9 6 3.6 3.3 6 1.8 7-.9 1 .4 2.7 10.4-1.7 1.3-7 1-7-1-5-2.2-4-3.1-6.1-8-2.2-5-1.2-5 0-6 1-5 4.5-8.6 7-6.9 10-5.8 6-2.1zM190.9 405l1.1-.3 1.4 1.3 4.3 7 .1 2-49.8 30.9-1 .5-1.2-.4-5.1-8 .1-2zM211.6 440l1.4-.2 1.6 1.2 5.6 10-37.2 50.6-2 1.6-6.4-10.2 8.3-12-2.5-5-10.4-16-14 2.3-1.5-1.3-5-9 4.5-1.4zM203 452.9l-21 4.7-.1 1.4 7.1 11.5 1 .6 1.6-1.1 11.7-15 .6-1zM226.2 486l3.8-.3 9 2 5 2.7 5.1 4.6 4.1 6 2.9 7 .6 5-.4 6-3.8 8-1.5 1.8-1.7 .2-7.5-8 2.8-5 .8-5-2-6-3.4-4.2-6-3.1-5-.2-5 1.3-6 3-7 4.9-4.1 4.3-2.2 5 .1 7 3.2 5.7 4 3.1 5 1.3 7-.9 1 .4 2.7 10.4-1.7 1.3-7 1-7-1-5-2.2-4-3.1-6.1-8-2.2-5-1.1-5-.2-5 .9-5 3.5-8 3.2-4 4.4-4 10.6-6.3 6-2.1zM268.9 531l1.1-.3 1.4 1.3 4.3 7 .1 2-49.8 30.9-2.2 .1-5.1-8 .1-2zM268.5 560l7.5-.4 6 1.2 5 2.2 4.1 3 5.3 6 3.6 6.3 2.2 6.7 .5 7-.4 4-2.1 6-3.9 6-4.3 4.3-7 4.9-6 3-8 2.1-5 .2-6-1.2-5-2.1-7.7-6.2-3.7-5-3.1-6-1.8-6-.3-6 .5-4 2-6 3.1-5 3.6-4 10.4-7.2 5-2.3zM302.5 565l7.5-.8 2 .6 5.3 9.2-2.3 .3-13-2.9-3.2-5.4zM272 571.9l-8 2.9-7 4.8-5.4 6.4-1.6 5-.3 3 .8 4 2.4 5 4.1 4.3 7 2.9 4 0 4-.9 8-3.8 7.7-6.5 2.6-4 1-3 .3-4-.7-4-1.8-4-3.1-3.9-3-2.3-4-1.7zM316.1 610l1.9-.8 1 .4 5.4 9.4-20.3 41 .9 .9 1-.5 31-19.1 1-.2 1 .7 4.6 8.2-4 3-47.6 29-6.1-9-.1-2 19.7-40-1.5-.1-31 19-1 .1-1-1-4.4-8z"/><path id="lt-der" fill-rule="evenodd" d="M813.1 214l7.9-.4 5 1.7 1.2 1.7-5.6 9-7.6-.2-3 1.8-3.1 3.4-2.2 4-.9 4 .8 3 2.4 2 2 .4 3-1 17-14 5-2.6 4-.9 6 .6 5 2.2 4 3.2 3 4.4 1.4 3.7 .3 5-.4 4-1.8 5-6.2 10-4 4-4.5 3-4.8 1.6-6 .1-6.9-1.7-1.7-1-.2-1 4.8-9 7 .8 3-.4 4-2 3.1-3.4 2.3-4 1-5-1.1-4-3.3-3.1-3-.4-3 1.1-15 12.6-5 2.9-4 1.2-5 .1-4.4-1.4-4.5-3-3.1-4.1-1.4-3.9-.4-4 .7-5 1.9-5 3.2-5.4 4-4.9 4.6-3.7zM786.5 263l4.5-.1 6 .9 5 1.8 7 3.9 6 4.7 4.2 4.8 3 5 1.4 4 .8 5-.2 6-2.1 7-2.6 5-3.5 4.7-4.4 4.3-4.6 3-6 2.2-6 .6-6-.6-6-2-7-3.7-5.8-4.5-4.2-4.4-3-4.6-2.3-6-.8-7 .8-6 2.9-7 3.2-5 4.4-5 3.8-3 7-3.2zM786 274.8l-4 1.1-3 1.7-2.8 2.4-2.8 4-2.1 7 1.3 7 5.4 7.1 9 6.1 8 2.3 5-.2 3-1.1 5-3.4 4.2-6.8 .8-6-1.5-6-4.5-6-7-5.2-7-3.3zM744.7 312l50.5 33-.2 1.4-4.9 7.6-2.1 1.4-43-1.3-2 .9 31.1 21 .2 2-5.3 7.4-3-1.3-47-30.9-1-1.2 4.8-8 2.2-1.6 40 1.1 6-.5-2-2-30.2-20-.1-1 3.2-5zM710.8 363l2.2 .6 48 31.6 .8 1.8-5.2 8-1.6 .8-1-.5-48.9-32.3 .1-2zM698.6 390l8.4-.6 5.1 1.6-2.9 9-1.2 1.8-7-.2-5 2.3-3.7 4.1-2 5-.1 5 2.4 6 4.6 5 7.8 5.3 6 2.7 4 .8 5-.4 3-1.1 4.7-4.3 2.7-6-.7-6-4.2-7 .2-1 8.3-6.6 2.3 1.6 3.7 6.1 2 8.9-1.8 9-3.2 6-3 3.9-3.2 3.1-4.8 3-7 2.3-4 .3-5-.3-7-2-6.4-3.3-6.6-4.8-5-5.2-3.2-5-1.9-5-.8-6 .5-6 1.4-4.8 2.7-5.2 4.3-5.5 5-4zM663 435l2 .1 5.8 3.9 .4 2-16.5 25 0 2 9.3 6.3 2-.1 16-23.9 1-.3 3.5 2 3.5 2.5 .3 1.5-15.7 24 1.1 2 10.7 7 1.6 .5 1-.7 18-26.7 2 .5 6.1 4.4-2.7 5-22.4 33.4-3-1.3-47-30.9-1-1.2zM633.6 479l1.4-.5 1 1.1 37.3 49.4-.2 2-6.1 9.1-2 .4-5-1.2-54-13.1-2.2-1.2 5.4-9 1.8-1.4 42 10.7 3-.1-28.1-36.2 .4-2zM586.1 552l1.9 .1 5 3.3 1.4 1.6-.2 1-16.5 25 0 2 9.3 6.3 2-.2 16-23.8 1-.3 3 1.7 4 2.8 .2 1.5-15.5 24 1.1 2 11.2 7.3 1 .2 1.6-1.5 17.4-25.9 2 .5 6.1 4.4-25.1 38.4-3-1.3-48-32.1zM555.1 609l5.9-.7 6 .3 11 4.4 7 4.5 5 4.4 4 5.3 2.4 4.8 1.1 4 .1 4-1.6 7.8-3.9 7.2-13.1 19.4-4-1.9-46-30.3-1-1.2 16.5-25 4.5-4.1zM559 620l-4 1.3-4.3 3.7-6.9 10-.1 2 33.3 21.5 2.3-2.5 6.6-11 .8-5-1.2-4-5.5-6.4-9-6.2-6-2.7z"/></defs></svg>
+
+  <header class="cabecera" id="cabecera">
+    <div class="envoltura cabecera-fila">
+      <a class="marca" href="#inicio" aria-label="La Toledana, ir al principio">
+        <img src="img/logo.svg" alt="" width="44" height="44" />
+        <span><b>La Toledana</b><small>Asociación de Vecinos · Ávila</small></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Secciones">
+        <a href="#talleres">Talleres</a>
+        <a href="#apuntarse">Cómo apuntarse</a>
+        <a href="#visitas">Visitas</a>
+        <a href="#excursiones">Excursiones</a>
+        <a href="#socio">Hazte socio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="cabecera-botones">
+        <button class="boton-letra" id="boton-letra" type="button" aria-pressed="false" title="Agrandar o achicar la letra">
+          <svg aria-hidden="true"><use href="#i-letra"/></svg><span>Letra grande</span>
+        </button>
+        <button class="boton-menu" id="boton-menu" type="button" aria-expanded="false" aria-controls="menu">
+          <svg aria-hidden="true"><use href="#i-menu"/></svg><span>Menú</span>
+        </button>
+      </div>
+    </div>
+    <div class="progreso" aria-hidden="true">
+      <span class="progreso-barra"></span>
+      <span class="progreso-ave"><svg class="ave" viewBox="0 0 64 34" aria-hidden="true">
+          <path d="M20 19.5l-13 3.5M20 18l-12 1" stroke="#d9672b" stroke-width="1.6" stroke-linecap="round"/>
+          <ellipse cx="29" cy="18" rx="11" ry="5" fill="#fffdf9" stroke="#1c2433" stroke-width="1.2"/>
+          <path d="M38 16c4-2 7-4 10-4" stroke="#fffdf9" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+          <path d="M38 16c4-2 7-4 10-4" stroke="#1c2433" stroke-width="1" stroke-linecap="round" fill="none" opacity=".35"/>
+          <circle cx="49" cy="11.5" r="3" fill="#fffdf9" stroke="#1c2433" stroke-width="1"/>
+          <path d="M51.5 11.5l9 2.5" stroke="#d9672b" stroke-width="2" stroke-linecap="round"/>
+          <g class="ala"><path d="M24 16c3-9 10-14 20-15c-4 5-8 10-12 15z" fill="#fffdf9" stroke="#1c2433" stroke-width="1.1" stroke-linejoin="round"/><path d="M36 4.5c2.5-2 5-3.2 8-3.5c-1.5 2-3 4-4.6 6z" fill="#1c2433"/></g>
+        </svg></span>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ===== Portada ===== -->
+    <section class="portada" id="inicio">
+      <div class="envoltura portada-texto">
+        <svg class="lt lt-animado portada-logo" viewBox="0 0 865 727" role="img" aria-label="Logo de La Toledana, Asociación de Vecinos">
+      <defs>
+        <linearGradient id="lt-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8dca4"/><stop offset="1" stop-color="#f3a94f"/></linearGradient>
+        <clipPath id="lt-corte"><path d="M50 91H850L425 714z"/></clipPath>
+        <clipPath id="lt-bajo"><path d="M193 336C300 312 350 306 438 306S600 312 688 336L425 720z"/></clipPath>
+        <mask id="lt-m-marco" maskUnits="userSpaceOnUse" x="0" y="60" width="865" height="667"><path class="lt-mascara lt-traza" pathLength="1" stroke-width="46" d="M425 712L50 92H850z"/></mask>
+        <mask id="lt-m-rayos" maskUnits="userSpaceOnUse" x="0" y="60" width="865" height="667"><path class="lt-rayos-mascara" fill="#fff" d="M188 300a250 190 0 0 1 500 0l40 34H148z"/></mask>
+        <mask id="lt-m-arriba" maskUnits="userSpaceOnUse" x="0" y="-20" width="865" height="747"><path class="lt-mascara lt-escribe" pathLength="1" stroke-width="90" d="M130 36H780"/></mask>
+        <mask id="lt-m-izq" maskUnits="userSpaceOnUse" x="-20" y="60" width="885" height="680"><path class="lt-mascara lt-escribe lt-luego" pathLength="1" stroke-width="96" d="M22 186L326 698"/></mask>
+        <mask id="lt-m-der" maskUnits="userSpaceOnUse" x="0" y="60" width="900" height="680"><path class="lt-mascara lt-escribe lt-luego" pathLength="1" stroke-width="96" d="M548 690L848 204"/></mask>
+      </defs>
+      <use href="#lt-cielo" class="lt-cielo" fill="url(#lt-grad)"/>
+      <g clip-path="url(#lt-corte)"><use href="#lt-sol" class="lt-sol"/>
+        <g class="lt-suelo"><use href="#lt-muro" class="lt-muro"/><use href="#lt-pena" class="lt-pena"/></g></g>
+      <g class="lt-tinta"><g mask="url(#lt-m-rayos)"><use href="#lt-dibujo"/></g><g class="lt-suelo"><g clip-path="url(#lt-bajo)"><use href="#lt-dibujo"/></g></g><g mask="url(#lt-m-marco)"><use href="#lt-dibujo"/></g></g>
+      <g class="lt-letras"><use href="#lt-arriba" mask="url(#lt-m-arriba)"/><use href="#lt-izq" mask="url(#lt-m-izq)"/><use href="#lt-der" mask="url(#lt-m-der)"/></g>
+      </svg>
+        <div>
+        <p class="antetitulo">Asociación de Vecinos Barrio de La Toledana</p>
+        <h1 class="titular-animado">Un barrio que se&nbsp;junta, <em>dentro y fuera de la&nbsp;muralla.</em></h1>
+        <p class="entradilla">Talleres para todas las edades, visitas guiadas por Ávila y una revista que llega a casa. Todo por <b>5&nbsp;€ al año por familia</b>.</p>
+        <div class="portada-botones">
+          <a class="boton boton-principal" href="#talleres">Ver los talleres <svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+          <a class="boton boton-claro" href="#socio">Hacerme socio</a>
+        </div>
+        </div>
+      </div>
+
+      <!-- Ilustración: la muralla de Ávila al amanecer, con su cigüeña -->
+      <svg class="muralla" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Dibujo de la muralla de Ávila al amanecer, con una cigüeña en lo alto de un torreón">
+        <defs>
+          <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f5f1ea" stop-opacity="0"/>
+            <stop offset="1" stop-color="#f7dfb6"/>
+          </linearGradient>
+          <pattern id="almenas" width="34" height="22" patternUnits="userSpaceOnUse"><rect width="20" height="22" fill="#dccfb8"/></pattern>
+          <pattern id="almenas-torre" width="22" height="20" patternUnits="userSpaceOnUse"><rect width="13" height="20" fill="#d3c4a8"/></pattern>
+          <pattern id="sillares" width="64" height="26" patternUnits="userSpaceOnUse">
+            <path d="M0 25.5h64M32 0v13M0 13h64M8 13v13M40 13v13" stroke="#c3b293" stroke-width="1.2" fill="none" opacity=".55"/>
+          </pattern>
+          <pattern id="sillares-torre" width="40" height="22" patternUnits="userSpaceOnUse">
+            <path d="M0 21.5h40M20 0v11M0 11h40M6 11v11M28 11v11" stroke="#b8a586" stroke-width="1.1" fill="none" opacity=".6"/>
+          </pattern>
+        </defs>
+        <rect width="1200" height="320" fill="url(#cielo)"/>
+        <!-- Nubes -->
+        <g class="nube nube-1" fill="#fffdf9" opacity=".9"><ellipse cx="160" cy="70" rx="46" ry="14"/><ellipse cx="190" cy="60" rx="30" ry="16"/><ellipse cx="135" cy="64" rx="22" ry="11"/></g>
+        <g class="nube nube-2" fill="#fffdf9" opacity=".75"><ellipse cx="620" cy="46" rx="38" ry="11"/><ellipse cx="645" cy="38" rx="24" ry="13"/></g>
+        <!-- Sol (el del logo) -->
+        <g class="sol">
+          <circle cx="842" cy="150" r="74" fill="#f0b552" opacity=".35"/>
+          <circle cx="842" cy="150" r="56" fill="#d98e1f"/>
+          <g class="rayos" stroke="#d98e1f" stroke-width="7" stroke-linecap="round">
+            <path d="M842 66v-22M780 90l-14-16M904 90l14-16M752 134l-20-6M932 134l20-6"/>
+          </g>
+        </g>
+        <!-- Pájaros -->
+        <g class="pajaros" fill="none" stroke="#3b4556" stroke-width="2.6" stroke-linecap="round">
+          <path class="pajaro" d="M300 70q9-9 18 0q9-9 18 0"/><path class="pajaro p2" d="M352 52q7-7 14 0q7-7 14 0"/><path class="pajaro p3" d="M1040 92q7-7 14 0q7-7 14 0"/><path class="pajaro p4" d="M470 34q6-6 12 0q6-6 12 0"/>
+        </g>
+        <!-- Lienzo de muralla -->
+        <rect x="0" y="186" width="1200" height="22" fill="url(#almenas)"/>
+        <rect x="0" y="206" width="1200" height="114" fill="#dccfb8"/>
+        <rect x="0" y="206" width="1200" height="114" fill="url(#sillares)"/>
+        <!-- Torreones (cubos) -->
+        <g class="capa-torres">
+        <g class="torre">
+          <rect x="88" y="126" width="96" height="20" fill="url(#almenas-torre)"/>
+          <path d="M88 146h96v174H88z" fill="#d3c4a8"/><path d="M88 146h96v174H88z" fill="url(#sillares-torre)"/><path d="M160 146h24v174h-24z" fill="#b9a789" opacity=".45"/>
+        </g>
+        <g class="torre">
+          <rect x="420" y="112" width="100" height="20" fill="url(#almenas-torre)"/>
+          <path d="M420 132h100v188H420z" fill="#d3c4a8"/><path d="M420 132h100v188H420z" fill="url(#sillares-torre)"/><path d="M495 132h25v188h-25z" fill="#b9a789" opacity=".45"/>
+        </g>
+        <g class="torre">
+          <rect x="640" y="112" width="100" height="20" fill="url(#almenas-torre)"/>
+          <path d="M640 132h100v188H640z" fill="#d3c4a8"/><path d="M640 132h100v188H640z" fill="url(#sillares-torre)"/><path d="M715 132h25v188h-25z" fill="#b9a789" opacity=".45"/>
+        </g>
+        <g class="torre">
+          <rect x="1000" y="120" width="96" height="20" fill="url(#almenas-torre)"/>
+          <path d="M1000 140h96v180h-96z" fill="#d3c4a8"/><path d="M1000 140h96v180h-96z" fill="url(#sillares-torre)"/><path d="M1072 140h24v180h-24z" fill="#b9a789" opacity=".45"/>
+        </g>
+        </g>
+        <!-- Puerta entre los dos torreones -->
+        <path d="M545 320v-74a35 35 0 0 1 70 0v74z" fill="#1c2433"/>
+        <path d="M545 246a35 35 0 0 1 70 0" fill="none" stroke="#b9a789" stroke-width="7"/>
+        <!-- Nido y cigüeña sobre el último torreón -->
+        <g class="ciguena">
+          <path d="M1012 122c10-12 62-12 72 0c-6 8-66 8-72 0z" fill="#7a5a36"/>
+          <path d="M1016 118l66-4M1020 112l58 6" stroke="#5e4428" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M1056 112l-3 -22M1062 112l-1 -22" stroke="#d9672b" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="1060" cy="80" rx="22" ry="12" fill="#fffaf0"/>
+          <path d="M1044 76c12-4 28-4 38 6c-10 6-28 8-38-6z" fill="#1c2433"/>
+          <path d="M1070 74c6-10 8-22 6-30" stroke="#fffaf0" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <circle cx="1076" cy="42" r="7" fill="#fffaf0"/>
+          <path d="M1082 42l22 6" stroke="#d9672b" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="1077" cy="40" r="1.6" fill="#1c2433"/>
+        </g>
+        <!-- Encinas delante -->
+        <g fill="#1f6b4f">
+          <circle cx="250" cy="300" r="34"/><circle cx="282" cy="292" r="28"/><rect x="262" y="300" width="8" height="24" fill="#154d39"/>
+          <circle cx="880" cy="304" r="30"/><circle cx="908" cy="298" r="24"/><rect x="890" y="304" width="7" height="20" fill="#154d39"/>
+          <circle cx="1170" cy="300" r="32"/>
+        </g>
+      </svg>
+    </section>
+
+    <!-- ===== Cifras ===== -->
+    <section class="cifras" aria-label="La asociación en cifras">
+      <div class="envoltura cifras-fila">
+        <div class="cifra aparece"><b data-cuenta="25">25</b><span>talleres cada curso</span></div>
+        <div class="cifra aparece"><b data-cuenta="4">4</b><span>espacios cedidos por el Ayuntamiento de Ávila donde se imparten nuestros talleres</span></div>
+        <div class="cifra aparece"><b>5&nbsp;€</b><span>al año, por familia entera</span></div>
+      </div>
+    </section>
+
+    <!-- ===== Talleres ===== -->
+    <section class="seccion" id="talleres">
+      <div class="envoltura">
+        <header class="seccion-cab aparece">
+          <p class="antetitulo">Talleres del curso</p>
+          <h2>Algo para cada uno, <em>a dos pasos de casa</em>.</h2>
+          <p>Los talleres se desarrollan durante <b>8 meses, de octubre a mayo</b>, organizados en dos cuatrimestres: de octubre a enero y de febrero a mayo. <b>Te apuntas para todo el curso.</b> Hay que ser socio con la cuota del año pagada.</p>
+        </header>
+
+        <div class="filtros aparece" role="group" aria-label="Filtrar talleres por tipo">
+          <button type="button" class="filtro activo" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filtro" data-filtro="moverse" aria-pressed="false">Moverse</button>
+          <button type="button" class="filtro" data-filtro="bailar" aria-pressed="false">Bailar</button>
+          <button type="button" class="filtro" data-filtro="sentirse" aria-pressed="false">Sentirse bien</button>
+          <button type="button" class="filtro" data-filtro="memoria" aria-pressed="false">Memoria</button>
+          <button type="button" class="filtro" data-filtro="manos" aria-pressed="false">Con las manos</button>
+          <button type="button" class="filtro" data-filtro="aprender" aria-pressed="false">Aprender</button>
+          <button type="button" class="filtro" data-filtro="ninos" aria-pressed="false">Niños</button>
+        </div>
+        <p class="filtro-resumen" id="filtro-resumen" aria-live="polite">Mostrando los 25 talleres.</p>
+
+        <ul class="talleres" id="lista-talleres">
+          <li class="taller" data-tipo="moverse"><span class="taller-tipo">Moverse</span><h3>Pilates</h3><p>Fuerza, equilibrio y una espalda que lo agradece.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Colegio La Feria, Colegio Cervantes y Centro Polivalente Sur (según el grupo)</p></li>
+          <li class="taller" data-tipo="moverse"><span class="taller-tipo">Moverse</span><h3>Yoga</h3><p>Respiración, estiramientos y un rato de calma.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Sala de psicomotricidad, Colegio Juan de Yepes</p></li>
+          <li class="taller" data-tipo="moverse" data-app="Mantenimiento"><span class="taller-tipo">Moverse</span><h3>Gimnasia de mantenimiento</h3><p>Ejercicio suave para estar en forma a cualquier edad.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Sala de espejos, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="moverse" data-app="Caminando"><span class="taller-tipo">Moverse</span><h3>Camina con nosotros</h3><p>Paseos en grupo por Ávila y sus alrededores. Sin límite de plazas.</p><p class="taller-gratis">Gratis con el carnet de socio</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Salida desde el Centro Polivalente Sur</p></li>
+
+          <li class="taller" data-tipo="bailar"><span class="taller-tipo">Bailar</span><h3>Zumba</h3><p>Cardio y mucha fiesta.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Colegio Juan de Yepes</p></li>
+          <li class="taller" data-tipo="bailar"><span class="taller-tipo">Bailar</span><h3>Salsation</h3><p>Más técnica de baile y expresión.</p></li>
+          <li class="taller" data-tipo="bailar" data-app="Bailes de salón"><span class="taller-tipo">Bailar</span><h3>Bailes latinos</h3><p>Salsa, bachata y lo que suene. No hace falta pareja.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Colegio Juan de Yepes y Colegio Cervantes (según el grupo)</p></li>
+          <li class="taller" data-tipo="bailar"><span class="taller-tipo">Bailar</span><h3>Sevillanas</h3><p>Las cuatro sevillanas, paso a paso.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Sala de espejos, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="bailar" data-app="Jotas - bailes tradicionales"><span class="taller-tipo">Bailar</span><h3>Bailes tradicionales</h3><p>Jotas y bailes de siempre, para que no se pierdan.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Colegio Cervantes</p></li>
+          <li class="taller" data-tipo="bailar"><span class="taller-tipo">Bailar</span><h3>Bailes en línea</h3><p>Coreografías en fila, cada uno a su ritmo.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Gimnasio grande, Colegio Juan de Yepes</p></li>
+
+          <li class="taller" data-tipo="sentirse"><span class="taller-tipo">Sentirse bien</span><h3>Risoterapia</h3><p>Reírse también es hacer ejercicio. Y se nota.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Sala de espejos, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="memoria"><span class="taller-tipo">Memoria</span><h3>Activa tu mente</h3><p>Memoria, juegos y ejercicios para tener la cabeza en forma.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+
+          <li class="taller" data-tipo="manos" data-app="Dibujo y pintura"><span class="taller-tipo">Con las manos</span><h3>Pintura</h3><p>Del primer boceto al cuadro para colgar en casa.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos"><span class="taller-tipo">Con las manos</span><h3>Patchwork</h3><p>Retales que se convierten en colchas y cojines.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos"><span class="taller-tipo">Con las manos</span><h3>Bolillos</h3><p>El encaje de toda la vida, con paciencia y buena compañía.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos"><span class="taller-tipo">Con las manos</span><h3>Corte y confección</h3><p>Patrones, arreglos y tu propia ropa.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos" data-app="Iniciación costura-maquina"><span class="taller-tipo">Con las manos</span><h3>Iniciación a la costura</h3><p>Para quien empieza: la máquina deja de dar miedo.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos" data-app="Labores"><span class="taller-tipo">Con las manos</span><h3>Labores y punto</h3><p>Agujas, lana y conversación.</p><p class="taller-gratis">Gratis con el carnet de socio</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos"><span class="taller-tipo">Con las manos</span><h3>Ganchillo</h3><p>Del primer punto a la primera manta.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de pintura, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="manos" data-app="Mimbre - cestería"><span class="taller-tipo">Con las manos</span><h3>Cestería</h3><p>Mimbre trenzado a mano, como se ha hecho siempre.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Planta baja, Centro Polivalente Sur</p></li>
+
+          <li class="taller" data-tipo="aprender"><span class="taller-tipo">Aprender</span><h3>Informática</h3><p>El ordenador y el móvil, sin prisas y sin vergüenza.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de informática, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="aprender"><span class="taller-tipo">Aprender</span><h3>Mecanografía</h3><p>Escribir rápido y sin mirar el teclado.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de informática, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="aprender"><span class="taller-tipo">Aprender</span><h3>Guitarra</h3><p>Acordes, rasgueos y las canciones que te gustan.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Aula de informática, Centro Polivalente Sur</p></li>
+          <li class="taller" data-tipo="aprender"><span class="taller-tipo">Aprender</span><h3>Teatro</h3><p>Perder la vergüenza y subirse al escenario.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Colegio Cervantes</p></li>
+
+          <li class="taller" data-tipo="ninos" data-siempre><span class="taller-tipo">Niños</span><h3>Manualidades de niños</h3><p>Recortar, pegar, pintar… y llevarse a casa lo que hacen.</p><p class="taller-lugar"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Planta baja, Centro Polivalente Sur</p></li>
+        </ul>
+        <button type="button" class="boton ver-mas" id="ver-mas-talleres" hidden></button>
+        <p class="nota-seccion aparece" id="nota-talleres">Los días, las horas y el precio de cada grupo se dan en la sede. Las plazas son limitadas: si un grupo está completo, quedas en lista de espera por orden de llegada.</p>
+      </div>
+    </section>
+
+    <!-- ===== Cinta con los talleres ===== -->
+    <div class="cinta-marco" aria-hidden="true"><div class="cinta"><div class="cinta-pista"><div><span>Pilates</span><i>✦</i><span>Yoga</span><i>✦</i><span>Zumba</span><i>✦</i><span>Salsation</span><i>✦</i><span>Sevillanas</span><i>✦</i><span>Bailes latinos</span><i>✦</i><span>Pintura</span><i>✦</i><span>Patchwork</span><i>✦</i><span>Bolillos</span><i>✦</i><span>Guitarra</span><i>✦</i><span>Teatro</span><i>✦</i><span>Informática</span><i>✦</i><span>Activa tu mente</span><i>✦</i><span>Ganchillo</span><i>✦</i><span>Cestería</span><i>✦</i><span>Risoterapia</span><i>✦</i><span>Bailes en línea</span><i>✦</i><span>Camina con nosotros</span><i>✦</i></div><div><span>Pilates</span><i>✦</i><span>Yoga</span><i>✦</i><span>Zumba</span><i>✦</i><span>Salsation</span><i>✦</i><span>Sevillanas</span><i>✦</i><span>Bailes latinos</span><i>✦</i><span>Pintura</span><i>✦</i><span>Patchwork</span><i>✦</i><span>Bolillos</span><i>✦</i><span>Guitarra</span><i>✦</i><span>Teatro</span><i>✦</i><span>Informática</span><i>✦</i><span>Activa tu mente</span><i>✦</i><span>Ganchillo</span><i>✦</i><span>Cestería</span><i>✦</i><span>Risoterapia</span><i>✦</i><span>Bailes en línea</span><i>✦</i><span>Camina con nosotros</span><i>✦</i></div></div></div></div>
+
+    <!-- ===== Lugares ===== -->
+    <section class="seccion seccion-lugares" aria-labelledby="titulo-lugares">
+      <div class="envoltura">
+        <header class="seccion-cab aparece">
+          <p class="antetitulo">Dónde</p>
+          <h2 id="titulo-lugares">Cuatro espacios <em>cedidos por el Ayuntamiento de Ávila</em></h2>
+        </header>
+        <ul class="lugares">
+          <li class="lugar aparece"><span class="lugar-num">1</span><h3>Centro Polivalente Sur</h3><p>Sala de espejos y planta baja, aula de informática (1.ª planta) y aula de pintura (2.ª planta).</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle%20las%20Eras%201%2C%2005002%20%C3%81vila" target="_blank" rel="noopener noreferrer">Ver en el mapa <svg aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+          <li class="lugar aparece"><span class="lugar-num">2</span><h3>Colegio Cervantes</h3><p>Gimnasio grande y salas para baile, pilates y teatro.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Colegio%20P%C3%BAblico%20Cervantes%2C%20Calle%20Jes%C3%BAs%20del%20Gran%20Poder%2012%2C%2005003%20%C3%81vila" target="_blank" rel="noopener noreferrer">Ver en el mapa <svg aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+          <li class="lugar aparece"><span class="lugar-num">3</span><h3>Colegio Juan de Yepes</h3><p>Sala de psicomotricidad y gimnasio grande.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Colegio%20P%C3%BAblico%20Juan%20de%20Yepes%2C%20Calle%20Juan%20de%20Yepes%202%2C%2005002%20%C3%81vila" target="_blank" rel="noopener noreferrer">Ver en el mapa <svg aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+          <li class="lugar aparece"><span class="lugar-num">4</span><h3>Colegio La Feria</h3><p>Grupos de pilates de lunes y miércoles.</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Colegio%20P%C3%BAblico%20San%20Pedro%20Bautista%20La%20Feria%2C%20Plaza%20de%20la%20Feria%2C%2005002%20%C3%81vila" target="_blank" rel="noopener noreferrer">Ver en el mapa <svg aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Cómo apuntarse ===== -->
+    <section class="seccion seccion-apuntarse" id="apuntarse">
+      <div class="figuras" aria-hidden="true"><span class="figura f-sol"></span><span class="figura f-almena"></span><span class="figura f-circulo"></span><span class="figura f-estrella">✦</span></div>
+      <div class="envoltura">
+        <header class="seccion-cab aparece">
+          <p class="antetitulo">Paso a paso</p>
+          <h2>Cómo apuntarse a un taller</h2>
+        </header>
+        <ol class="pasos">
+          <li class="paso aparece"><span class="paso-num">1</span><div><h3>Hazte socio (o renueva)</h3><p>La cuota es de 5 € al año y vale para toda la familia. Hay que tener pagado el año en curso.</p></div></li>
+          <li class="paso aparece"><span class="paso-num">2</span><div><h3>Ven el día de apuntarse</h3><p>En octubre empieza el curso. Te apuntas para todo el curso, hasta mayo. Cada curso hay que apuntarse de nuevo, por orden de llegada.</p></div></li>
+          <li class="paso aparece"><span class="paso-num">3</span><div><h3>Paga el taller y recoge tu carnet</h3><p>En efectivo o por transferencia. Con el carnet de actividad, que se sella cada cuatrimestre.</p></div></li>
+          <li class="paso aparece"><span class="paso-num">4</span><div><h3>¿Completo? Lista de espera</h3><p>Por orden de llegada, y vale para todo el curso. En cuanto quede una plaza, te llamamos.</p></div></li>
+        </ol>
+
+        <div class="curso aparece" aria-label="Calendario del curso">
+          <div class="curso-tramo curso-uno"><b>Octubre – Enero</b><span>1.<sup>er</sup> cuatrimestre</span></div>
+          <div class="curso-tramo curso-dos"><b>Febrero – Mayo</b><span>2.º cuatrimestre</span></div>
+          <div class="curso-tramo curso-verano"><b>Junio – Septiembre</b><span>Verano, sin talleres</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Visitas ===== -->
+    <section class="seccion seccion-visitas" id="visitas">
+      <span class="cruce" aria-hidden="true"><svg class="ave ave-grande" viewBox="0 0 64 34" aria-hidden="true">
+          <path d="M20 19.5l-13 3.5M20 18l-12 1" stroke="#d9672b" stroke-width="1.6" stroke-linecap="round"/>
+          <ellipse cx="29" cy="18" rx="11" ry="5" fill="#fffdf9" stroke="#1c2433" stroke-width="1.2"/>
+          <path d="M38 16c4-2 7-4 10-4" stroke="#fffdf9" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+          <path d="M38 16c4-2 7-4 10-4" stroke="#1c2433" stroke-width="1" stroke-linecap="round" fill="none" opacity=".35"/>
+          <circle cx="49" cy="11.5" r="3" fill="#fffdf9" stroke="#1c2433" stroke-width="1"/>
+          <path d="M51.5 11.5l9 2.5" stroke="#d9672b" stroke-width="2" stroke-linecap="round"/>
+          <g class="ala"><path d="M24 16c3-9 10-14 20-15c-4 5-8 10-12 15z" fill="#fffdf9" stroke="#1c2433" stroke-width="1.1" stroke-linejoin="round"/><path d="M36 4.5c2.5-2 5-3.2 8-3.5c-1.5 2-3 4-4.6 6z" fill="#1c2433"/></g>
+        </svg></span>
+      <div class="envoltura visitas-rejilla">
+        <div class="aparece">
+          <p class="antetitulo">Visitas guiadas</p>
+          <h2>Ávila, <em>contada por quien la conoce</em>.</h2>
+          <p>Organizamos visitas guiadas para los socios a lo largo del año: la muralla, el casco histórico y otros rincones de Ávila y alrededores.</p>
+          <ul class="lista-check">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Plazas limitadas: te apuntas en la sede.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Si se llena, quedas en lista de espera y te avisamos si hay sitio.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Puedes apuntar a más personas de tu familia.</li>
+          </ul>
+          <!-- Próximas visitas: las rellena js/sitio.js con lo que hay en la app (si hay conexión con ella) -->
+          <div class="proximas" id="proximas-visitas" hidden>
+            <h3>Próximas visitas</h3>
+            <ul></ul>
+          </div>
+          <div class="proximas" id="visitas-realizadas" hidden>
+            <h3>Visitas ya realizadas</h3>
+            <ul></ul>
+          </div>
+        </div>
+        <div class="entrada aparece">
+          <div class="entrada-cuerpo">
+            <span class="entrada-sello">Visita guiada</span>
+            <b id="entrada-titulo">Próximamente</b>
+            <span id="entrada-detalle">Ahora mismo no hay ninguna programada. Pregunta en la sede.</span>
+          </div>
+          <div class="entrada-talon"><span>Socios</span><b>La Toledana</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-excursiones" id="excursiones">
+      <div class="envoltura">
+        <header class="seccion-cab aparece">
+          <p class="antetitulo" id="antetitulo-excursiones">Excursiones 2027</p>
+          <h2>Coge la maleta: <em>nos vamos de excursión</em>.</h2>
+          <p>Además de las visitas por Ávila, organizamos excursiones de uno o varios días. El precio, lo que incluye y la hora de salida, en la sede.</p>
+        </header>
+        <!-- Las rellena js/sitio.js con lo que hay en la app; si no hay conexión, se quedan estas. -->
+        <p class="pista-deslizar" aria-hidden="true">Desliza para ver las demás →</p>
+        <ol class="excursiones" id="lista-excursiones">
+          <li class="excursion aparece" style="--n: 0" data-hasta="2027-04-25">
+            <div class="excursion-escena escena-montana"><svg viewBox="0 0 160 80" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 80V52l26-24 16 12 28-30 30 34 16-10 44 30v16z" fill="#1f6f8b"/><path d="M62 18l8-8 9 10-7-2-5 4z" fill="#fffdf9"/><path d="M0 66c20-4 40 4 60 0s40-6 60-2 30 4 40 2v14H0z" fill="#5fb3c9"/><path class="barco" d="M84 66h22l-4 5H88z" fill="#fffdf9"/></svg><span class="excursion-dias">3 días</span></div>
+            <div class="excursion-cuerpo">
+              <p class="excursion-cuando"><svg aria-hidden="true"><use href="#i-calendario"/></svg>Del viernes 23 al domingo 25 de abril de 2027</p>
+              <h3>Los Fiordos leoneses</h3>
+              <p class="excursion-destino"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Riaño · León</p>
+              <p>Naturaleza espectacular en los Picos de Europa. Rutas y relax.</p>
+            </div>
+          </li>
+          <li class="excursion aparece" style="--n: 1" data-hasta="2027-05-15">
+            <div class="excursion-escena escena-molino"><svg viewBox="0 0 160 80" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 64c30-6 60-6 90-2s50 2 70-2v20H0z" fill="#c9a24a"/><path d="M52 64V34l8-8 8 8v30z" fill="#fffdf9" stroke="#1c2433" stroke-width="1.5"/><path d="M52 34l8-10 8 10z" fill="#1c2433"/><g class="aspas"><path d="M60 30L42 12M60 30L78 12M60 30L42 48M60 30L78 48" stroke="#1c2433" stroke-width="3" stroke-linecap="round"/></g><path d="M104 64V44h26v20z" fill="#9a5f0a"/><path d="M100 44h34l-4-6h-26z" fill="#7a4708"/></svg><span class="excursion-dias">1 día</span></div>
+            <div class="excursion-cuerpo">
+              <p class="excursion-cuando"><svg aria-hidden="true"><use href="#i-calendario"/></svg>Sábado 15 de mayo de 2027</p>
+              <h3>Tembleque, Consuegra y El Toboso</h3>
+              <p class="excursion-destino"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Ciudad Real</p>
+              <p>¡Ruta de Don Quijote! Paisajes de molinos, historia y tradición manchega.</p>
+            </div>
+          </li>
+          <li class="excursion aparece" style="--n: 2" data-hasta="2027-06-06">
+            <div class="excursion-escena escena-rio"><svg viewBox="0 0 160 80" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 80V20l30 10 20-14 18 30 24-4 14-26 28 22 26-8v50z" fill="#7a8f4a"/><path d="M0 80c26-10 40-22 70-24s50 6 90-6v30z" fill="#1f6f8b"/><g class="barco"><path d="M60 62h26l-5 6H64z" fill="#fffdf9"/><path d="M70 62v-8h6v8" fill="#fffdf9"/></g><path d="M110 40l4-8 4 8M124 36l4-8 4 8" stroke="#3f5a2a" stroke-width="2" fill="none"/></svg><span class="excursion-dias">2 días</span></div>
+            <div class="excursion-cuerpo">
+              <p class="excursion-cuando"><svg aria-hidden="true"><use href="#i-calendario"/></svg>Sábado 5 y domingo 6 de junio de 2027</p>
+              <h3>Los Arribes del Duero</h3>
+              <p class="excursion-destino"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Miranda do Douro · Portugal</p>
+              <p>Cañones del Duero, paisajes de viñedos y paseo en barco.</p>
+            </div>
+          </li>
+          <li class="excursion aparece" style="--n: 3" data-hasta="2027-10-12">
+            <div class="excursion-escena escena-pueblo"><svg viewBox="0 0 160 80" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 80V50c40-10 80-12 160-4v34z" fill="#8a9a4a"/><path d="M40 52V30h14v22zM56 52V36h18v16zM76 52V22l7-8 7 8v30zM92 52V34h16v18z" fill="#e7c9a0" stroke="#9a5f0a" stroke-width="1.2"/><path d="M38 30l9-6 9 6zM54 36l11-6 11 6zM90 34l10-6 10 6z" fill="#b0452f"/><circle cx="20" cy="62" r="5" fill="#4f6b2a"/><circle cx="130" cy="60" r="6" fill="#4f6b2a"/><circle cx="146" cy="64" r="4" fill="#4f6b2a"/></svg><span class="excursion-dias">4 días</span></div>
+            <div class="excursion-cuerpo">
+              <p class="excursion-cuando"><svg aria-hidden="true"><use href="#i-calendario"/></svg>Del sábado 9 al martes 12 de octubre de 2027</p>
+              <h3>La Toscana española</h3>
+              <p class="excursion-destino"><svg aria-hidden="true"><use href="#i-lugar"/></svg>Matarraña · Teruel</p>
+              <p>Pueblos con encanto, olivares, viñedos y gastronomía local.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="proximas" id="excursiones-realizadas" hidden>
+          <h3>Excursiones ya realizadas</h3>
+          <ul></ul>
+        </div>
+        <p class="excursiones-nota aparece"><svg aria-hidden="true"><use href="#i-info"/></svg>Para apuntarse hay que ser socio con la cuota del año pagada. Las plazas son por orden de llegada.</p>
+      </div>
+    </section>
+
+    <!-- ===== Hazte socio ===== -->
+    <section class="seccion seccion-socio" id="socio">
+      <div class="figuras" aria-hidden="true"><span class="figura f-sol"></span><span class="figura f-almena"></span><span class="figura f-circulo"></span><span class="figura f-estrella">✦</span></div>
+      <div class="envoltura socio-rejilla">
+        <div class="carnet aparece" aria-hidden="true">
+          <div class="carnet-cab"><img src="img/logo.svg" alt="" width="40" height="40" /><span>Asociación de Vecinos<br><b>Barrio de La Toledana</b></span></div>
+          <div class="carnet-cuerpo">
+            <span class="carnet-tipo">Carnet de socio</span>
+            <span class="carnet-num">Nº <b>0000</b></span>
+            <span class="carnet-nombre">Tu familia</span>
+            <span class="carnet-dir">Ávila</span>
+          </div>
+          <span class="carnet-sello">Pagado</span>
+        </div>
+        <div class="aparece">
+          <p class="antetitulo">Hazte socio</p>
+          <h2><span class="precio">5&nbsp;€</span> al año. <em>Para toda la familia.</em></h2>
+          <p>Una sola cuota por familia: con ella podéis apuntaros a los talleres y a las visitas, y os llega la revista de la asociación.</p>
+          <ul class="lista-check">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Te damos tu carnet de socio en el momento.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Puedes pagar varios años por adelantado.</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>En efectivo o por transferencia.</li>
+          </ul>
+          <a class="boton boton-principal" href="#contacto">Dónde hacerme socio <svg aria-hidden="true"><use href="#i-flecha"/></svg></a>
+          <a class="boton boton-claro" id="ir-solicitud" href="#solicitud" hidden>Pedirlo por internet</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Solicitud para hacerse socio: js/sitio.js solo la enseña si hay conexión con la app ===== -->
+    <section class="seccion seccion-solicitud" id="solicitud" hidden>
+      <div class="envoltura estrecha">
+        <header class="seccion-cab">
+          <p class="antetitulo">Pídelo desde casa</p>
+          <h2>Quiero hacerme <em>socio</em></h2>
+          <p>Déjanos tus datos y te llamamos. La cuota es de 5 € al año por familia.</p>
+        </header>
+        <form id="form-socio" class="form-socio" novalidate>
+          <label class="campo-web"><span>Nombre</span><input id="s-nombre" name="nombre" autocomplete="given-name" maxlength="100" required /></label>
+          <label class="campo-web"><span>Apellidos</span><input id="s-apellidos" name="apellidos" autocomplete="family-name" maxlength="150" required /></label>
+          <label class="campo-web"><span>Teléfono</span><input id="s-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required /></label>
+          <label class="campo-web"><span>Correo (si tienes)</span><input id="s-correo" name="correo" type="email" autocomplete="email" maxlength="150" /></label>
+          <label class="campo-web"><span>Dirección (calle, número y piso)</span><input id="s-direccion" name="direccion" autocomplete="street-address" maxlength="200" required /></label>
+          <label class="campo-web"><span>¿Cuántas personas sois en casa?</span><input id="s-personas" name="personas" type="number" inputmode="numeric" min="1" max="15" value="1" required /></label>
+          <label class="casilla-web"><input type="checkbox" name="ya_socio" /> <span>Alguien de mi casa ya es o ha sido socio</span></label>
+          <label class="campo-web"><span>¿Algo más? (opcional)</span><textarea name="comentario" rows="2" maxlength="500"></textarea></label>
+          <!-- Casilla trampa para robots: las personas no la ven -->
+          <div class="trampa" aria-hidden="true"><label>No rellenar <input type="text" name="web_personal" tabindex="-1" autocomplete="off" /></label></div>
+          <label class="casilla-web"><input type="checkbox" name="acepta" required /> <span>He leído la <a href="privacidad.html" target="_blank">privacidad</a> y quiero que me contactéis</span></label>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button type="submit" class="boton boton-principal">Enviar solicitud</button>
+        </form>
+        <p class="form-bien" id="form-bien" role="status" tabindex="-1" hidden><b>¡Recibida!</b> Te llamaremos. Si tienes prisa, pásate por la sede o llama al 920 21 13 00.</p>
+      </div>
+    </section>
+
+    <!-- ===== Preguntas ===== -->
+    <section class="seccion" id="preguntas">
+      <div class="envoltura estrecha">
+        <header class="seccion-cab aparece">
+          <p class="antetitulo">Dudas de siempre</p>
+          <h2>Preguntas frecuentes</h2>
+        </header>
+        <div class="preguntas aparece">
+          <details><summary>¿Tengo que ser socio para apuntarme a un taller?</summary><p>Sí. Hay que tener pagada la cuota de socio del año en curso (5 € por familia).</p></details>
+          <details><summary>¿La cuota es por persona?</summary><p>No: es por familia. Con una cuota, todos los de casa sois socios.</p></details>
+          <details><summary>¿Me apunto para todo el curso?</summary><p>Sí. Los talleres duran 8 meses, de octubre a mayo, en dos cuatrimestres: te apuntas una vez y vale para los dos.</p></details>
+          <details><summary>Estuve el curso pasado, ¿tengo la plaza guardada?</summary><p>No: cada curso hay que volver a apuntarse, por orden de llegada.</p></details>
+          <details><summary>¿Y si el taller está completo?</summary><p>Te apuntamos en la lista de espera, por orden de llegada. Vale para todo el curso (de octubre a mayo): cuando quede una plaza, llamamos a la primera persona de la lista.</p></details>
+          <details><summary>¿Cómo puedo pagar?</summary><p>En efectivo o por transferencia.</p></details>
+          <details><summary>¿Qué es el carnet de actividad?</summary><p>Es el carnet de cada taller. Se sella cada cuatrimestre que lo pagas, así que solo se hace la primera vez.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="seccion seccion-contacto" id="contacto">
+      <div class="envoltura">
+        <header class="seccion-cab aparece">
+          <p class="antetitulo">Contacto</p>
+          <h2>Ven a vernos</h2>
+          <p>Para hacerte socio, apuntarte a un taller o a una visita, pásate por la sede.</p>
+        </header>
+        <div class="contacto-rejilla aparece">
+          <div class="contacto-dato"><svg aria-hidden="true"><use href="#i-lugar"/></svg><div><b>Sede</b><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Calle%20las%20Eras%201%2C%2005002%20%C3%81vila" target="_blank" rel="noopener noreferrer">C/ Las Eras, 1, 1.ª planta<br>05002 Ávila</a></span></div></div>
+          <div class="contacto-dato"><svg aria-hidden="true"><use href="#i-reloj"/></svg><div><b>Horario de atención al público</b><span>Lunes y jueves,<br>de 19:00 a 20:00</span></div></div>
+          <div class="contacto-dato"><svg aria-hidden="true"><use href="#i-telefono"/></svg><div><b>Teléfono</b><span><a href="tel:+34920211300">920 21 13 00</a></span></div></div>
+          <div class="contacto-dato"><svg aria-hidden="true"><use href="#i-correo"/></svg><div><b>Correo</b><span><a href="mailto:avtoledana@yahoo.es">avtoledana@yahoo.es</a><br><a href="mailto:avtoledana@fava.es">avtoledana@fava.es</a></span></div></div>
+        </div>
+        <p class="redes aparece">Síguenos: <a href="https://x.com/AvToledana" target="_blank" rel="noopener noreferrer">X (@AvToledana)</a> · <a href="https://t.me/latoledanaavila" target="_blank" rel="noopener noreferrer">Telegram</a> · Facebook: «Toledana Barrio Avila»</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="envoltura pie-fila">
+      <div class="marca marca-pie"><img src="img/logo.svg" alt="" width="40" height="40" /><span><b>La Toledana</b><small>Asociación de Vecinos Barrio de La Toledana · Ávila</small></span></div>
+      <p>Esta web no usa cookies. Solo recibimos tus datos si tú nos los envías.</p>
+      <p class="pie-legal"><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a></p>
+    </div>
+  </footer>
+
+  <script src="js/sitio.js" defer></script>
+</body>
+</html>

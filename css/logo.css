@@ -1,0 +1,30 @@
+/* Logo de la asociación (el de siempre, dibujado en vectores). Las piezas están en index.html (#lt-…).
+   El dibujo no se toca: solo se colorea por debajo y se anima por partes. */
+.lt { overflow: visible; display: block; }
+.lt-tinta { fill: var(--lt-tinta, #1c2443); }
+.lt-letras { fill: var(--lt-letras, var(--lt-tinta, #1c2443)); }
+.lt-muro { fill: #ecd9b5; }
+.lt-pena { fill: #fff8ea; }
+.lt-sol { fill: #fff3c4; transform-origin: 438px 300px; }
+.lt-mascara { fill: none; stroke: #fff; }
+
+/* Emblema pequeño (menú y cabecera): el sol sube al abrir la app y brilla al pasar por encima */
+.marca .lt-sol { animation: lt-amanece .9s .15s cubic-bezier(.2, 1.3, .4, 1) backwards; }
+@media (hover: hover) { .logo:hover .marca .lt-sol { animation: lt-brilla 1.1s ease-in-out infinite; } .logo:hover .marca { transform: rotate(-3deg) scale(1.06); } }
+.marca { transition: transform .35s cubic-bezier(.34, 1.56, .64, 1); }
+
+/* Logo entero animado: se dibuja el triángulo, sale el sol con sus rayos, sube la muralla y se escriben las letras */
+.lt-animado .lt-traza { stroke-dasharray: 1; stroke-dashoffset: 1; animation: lt-traza .9s .1s cubic-bezier(.6, 0, .2, 1) forwards; }
+.lt-animado .lt-cielo { opacity: 0; animation: lt-aparece .8s .55s ease-out forwards; }
+.lt-animado .lt-suelo { transform: translateY(70px); opacity: 0; animation: lt-sube .75s .6s cubic-bezier(.16, 1, .3, 1) forwards; }
+.lt-animado .lt-sol { transform: translateY(60px); animation: lt-sube .9s .85s cubic-bezier(.2, 1.3, .4, 1) forwards, lt-brilla 2.6s 2.2s ease-in-out infinite; }
+.lt-animado .lt-rayos-mascara { transform: scale(.12); transform-origin: 438px 300px; animation: lt-crece .85s .95s cubic-bezier(.2, .8, .2, 1) forwards; }
+.lt-animado .lt-escribe { stroke-dasharray: 1; stroke-dashoffset: 1; animation: lt-traza .7s 1.15s cubic-bezier(.5, 0, .3, 1) forwards; }
+.lt-animado .lt-escribe.lt-luego { animation-delay: 1.4s; }
+@keyframes lt-traza { to { stroke-dashoffset: 0; } }
+@keyframes lt-aparece { to { opacity: 1; } }
+@keyframes lt-sube { to { transform: none; opacity: 1; } }
+@keyframes lt-crece { to { transform: none; } }
+@keyframes lt-amanece { from { transform: translateY(70px); } }
+@keyframes lt-brilla { 0%, 100% { fill: #fff3c4; } 50% { fill: #ffb62e; } }
+@media (prefers-reduced-motion: reduce) { .lt *, .marca, .marca * { animation-duration: .01s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition: none !important; } }
